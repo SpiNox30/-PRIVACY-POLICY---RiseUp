@@ -1,0 +1,86 @@
+# Politique de Confidentialité - RiseUp
+
+**Dernière mise à jour : 14 janvier 2026**
+
+## Introduction
+
+RiseUp ("nous", "notre", "l'application") respecte votre vie privée. Cette politique explique comment nous collectons, utilisons et protégeons vos données.
+
+## 1. Données collectées
+
+### 1.1 Données stockées localement
+- **Alarmes** : heure, répétition, sons, défis
+- **Routines** : nom, étapes, durée
+- **Sessions de sommeil** : heure de coucher, durée, qualité
+- **Préférences** : paramètres de l'application
+
+**Ces données sont stockées uniquement sur votre appareil et ne sont jamais transmises à nos serveurs.**
+
+### 1.2 Données collectées par des tiers
+
+**Google AdMob (version gratuite uniquement)**
+- Identifiant publicitaire
+- Adresse IP
+- Données de navigation
+- [Politique AdMob](https://support.google.com/admob/answer/6128543)
+
+**Google Play Billing**
+- Informations de transaction (anonymisées)
+- Statut d'abonnement Premium
+- [Politique Google Play](https://policies.google.com/privacy)
+
+**Firebase Analytics**
+- Données d'utilisation anonymisées
+- Statistiques de crash
+- [Politique Firebase](https://firebase.google.com/support/privacy)
+
+## 2. Utilisation des données
+
+Nous utilisons vos données pour :
+- ✅ Fonctionner correctement (alarmes, routines, statistiques)
+- ✅ Améliorer l'expérience utilisateur
+- ✅ Afficher des publicités pertinentes (version gratuite)
+- ✅ Gérer les abonnements Premium
+
+**Nous ne vendons jamais vos données à des tiers.**
+
+## 3. Partage des données
+
+Vos données ne sont partagées qu'avec :
+- **Google AdMob** : pour afficher des publicités (version gratuite)
+- **Google Play** : pour gérer les achats Premium
+- **Firebase** : pour analyser les performances et crashs
+
+## 4. Sécurité
+
+- 🔒 Toutes les données sont stockées localement sur votre appareil
+- 🔒 Aucune authentification requise
+- 🔒 Pas de compte utilisateur
+- 🔒 Chiffrement des données sensibles (en cours)
+
+## 5. Vos droits (RGPD)
+
+Vous avez le droit de :
+- **Accéder** à vos données (stockées localement)
+- **Supprimer** vos données (désinstallez l'app)
+- **Exporter** vos données (fonctionnalité d'export disponible)
+- **Refuser** le suivi publicitaire (paramètres Android)
+
+## 6. Données des enfants
+
+RiseUp ne collecte pas sciemment de données d'enfants de moins de 13 ans. Si vous pensez que nous avons collecté de telles données, contactez-nous.
+
+## 7. Modifications
+
+Nous pouvons modifier cette politique. Les changements seront publiés sur cette page.
+
+## 8. Contact
+
+Pour toute question :
+📧 **Email** : contact@riseup-app.com
+🌐 **Site web** : https://riseup-app.com
+
+---
+
+**Version Premium :**
+Les utilisateurs Premium ne voient aucune publicité et ne sont donc pas concernés par le suivi publicitaire AdMob.
